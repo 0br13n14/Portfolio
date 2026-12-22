@@ -9,5 +9,5 @@ const CONFIG = {
   kofi: "https://ko-fi.com/nicholasliphapang",
 
   // Umami website ID. Leave empty ("") to keep analytics switched off.
-  umamiId: ""
+  umamiId: "0702cf2a-6590-434c-87fc-daa80e1c7d33"
 };
