@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nicholas Liphapang | Freelance Web Developer and Automation</title>
+  <meta name="description" content="Freelance web developer and workflow automation builder in Maseru, Lesotho. Websites and workflow automation for businesses, available for remote projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nicholas Liphapang | Freelance Web Developer and Automation">
+  <meta property="og:description" content="Freelance web developer and workflow automation builder in Maseru, Lesotho. Websites and workflow automation for businesses, available for remote projects.">
+  <meta name="theme-color" content="#1F4FD8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F4FD8'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='700' text-anchor='middle' fill='white'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Applies the saved theme before the page paints, so there is no flash -->
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <strong>Nicholas Liphapang</strong>
+      <button class="switch" id="theme" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+        <span class="knob" aria-hidden="true">
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+        </span>
+      </button>
+    </header>
+
+    <main>
+      <h1>Websites and workflow automation for businesses</h1>
+      <p class="lead">Helping businesses run more efficiently. Based in Maseru, Lesotho, available for remote projects.</p>
+      <div class="actions">
+        <a class="btn primary large" id="hero-cta" href="#contact" rel="noopener" data-umami-event="hero-cta">Start a project</a>
+      </div>
+
+      <section id="services">
+        <h2>Services</h2>
+        <div class="service">
+          <h3>Workflow automation</h3>
+          <p>Repetitive work handled automatically, with faster responses and fewer mistakes.</p>
+          <ul>
+            <li>Instant replies and follow-ups, even outside office hours</li>
+            <li>Enquiries validated, logged and sent to the right person</li>
+            <li>Data entry, reports and reminders without manual effort</li>
+            <li>Connecting spreadsheets, email and apps</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Websites and web development</h3>
+          <p>Clear, fast sites that work for your business around the clock and turn visitors into enquiries.</p>
+          <ul>
+            <li>Business sites and landing pages built to convert</li>
+            <li>Available anytime, on any device</li>
+            <li>Contact forms that feed straight into your workflow</li>
+            <li>Redesigns and maintenance that keep the message sharp and the site fast</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Start a project</h2>
+        <p>Send a short message about what you need and get a reply with next steps. No forms, no commitment.</p>
+        <div class="actions">
+          <a class="btn primary" id="wa-link" href="#contact" target="_blank" rel="noopener" data-umami-event="whatsapp-click">Message on WhatsApp</a>
+          <a class="btn" id="email-link" href="#contact" data-umami-event="email-click">Email</a>
+        </div>
+      </section>
+
+      <section id="support">
+        <h2>Support the work</h2>
+        <p>Support independent projects and the development of new tools.</p>
+        <div class="actions">
+          <a class="btn" id="kofi" href="#support" target="_blank" rel="noopener" data-umami-event="donate-kofi">Support on Ko-fi</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>&copy; <span id="year"></span> Nicholas Liphapang. Maseru, Lesotho. Working remotely.</footer>
+
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
